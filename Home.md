@@ -82,10 +82,10 @@ DB50XG's version cured the save/load related problem but it had non-working Bass
 And even the ASIO output mode had serious stability problems (quitting from the Midi client in 99% of cases resulted in a hung ghost process).
 This fork also had broken dual port functionality (only port A worked).
 
-And both forks inherited the problem of integrated Bass libraries. Kode54 had decided to replace pure WinMM Waveout to Bass/Basswasapi right before the abandonment. Since VST Midi driver is an in-process driver it could not use its own Bass libraries if the Midi client already used some other versions of Bass libraries.
+And both forks inherited the problem of integrated Bass libraries. Kode54 had decided to replace pure WinMM Waveout to Bass/Basswasapi right before the abandonment. Since VST Midi driver is an in-process driver it could not use its own Bass libraries if the Midi client already used some other versions of Bass libraries.  
 More info: [Re: Yamaha S-YXG50 Portable VSTi (a software MIDI synth)](https://www.vogons.org/viewtopic.php?p=596545#p596545)
 
-This was also true the other way around: If a Midi client used VST Midi driver then it could not use its own Bass libraries afterward since the libraries were already loaded to the client's address space through VST Midi driver.
+This was also true the other way around: If a Midi client used VST Midi driver then it could not use its own Bass libraries afterward since the libraries were already loaded to the client's address space through VST Midi driver.  
 More Info: [Re: Falcosoft Soundfont Midi Player + Munt VSTi + BassMidi VSTi](https://www.vogons.org/viewtopic.php?p=1066041#p1066041)
 
 Both situations could cause subtle and hard to debug problems.
@@ -94,7 +94,7 @@ The change to Bass libraries also resulted in inferior MIDI timing/precision. Th
 Both versions dropped timestamps so Midi precision depended on Bass update period (5-10ms at best case) or ASIO buffer size (above about 20ms buffer size the result was horrible).
 
 On Vogons there was (actually still is) a thread about the driver where many would have liked to see a version that fixed the main bugs.
-That was the point where the story of this fork began:
+That was the point where the story of this fork began:  
 https://www.vogons.org/viewtopic.php?p=1173844#p1173844
  
 
