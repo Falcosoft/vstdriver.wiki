@@ -28,7 +28,6 @@ If you would like to support the development of VST MIDI Driver (Falcomod) you c
 
 ![vstconfig1](https://github.com/Falcosoft/vstdriver/assets/40074203/91f0d759-791e-4860-bfb0-7c18cb530400)
 ![vstconfig2](https://github.com/Falcosoft/vstdriver/assets/40074203/c73557a1-1775-4c97-9a21-57a28fea0ef7)
-![vstconfig3](https://github.com/Falcosoft/vstdriver/assets/40074203/c13bdb2f-7671-4782-8bf6-9e16d9e2a08b)
 
 ### Some guidelines for the new features and options:  
 **Sample rate:** The best option is if you select the sample rate to be the same as the audio card's sample rate selected on Windows -> Speaker Properties -> Advanced tab. This way no resampling is necessary by Windows. The only problem is that some plugins are sample rate dependent or work best with a particular sample rate. E.g. S-YXG50 works best only with 44100/48000 Hz. On other frequencies it produces bad output (most noticeable at 32000 and 192000 Hz , but 96000 Hz is alo problematic). Munt VSTi has the most proper timing on 32000 Hz. OPL3 plugins has the best emulation accuracy at 49716 Hz. Of course in these cases the emulation accuracy is more important than some resampling. Generally 48000 Hz is the most compatible one.
