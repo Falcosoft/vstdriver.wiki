@@ -5,7 +5,7 @@ This fork of the driver supports Windows NT4 SP6/2000/XP/Vista/7/8/10/11 (both W
 
 If you would like to support the development of VST MIDI Driver (Falcomod) you can donate through PayPal: 
 
-[![Donate through PayPal](https://github.com/Falcosoft/vstdriver/blob/master/Help/donate.gif?raw=true)](https://www.paypal.com/donate/?hosted_button_id=SY5KG9XCVDVW6) 
+[![Donate through PayPal](https://raw.githubusercontent.com/Falcosoft/vstdriver/master/Help/donate.gif)](https://www.paypal.com/donate/?hosted_button_id=SY5KG9XCVDVW6) 
 
  
 
