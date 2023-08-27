@@ -113,5 +113,3 @@ Have fun.
 Zoltán Bacskó (Falco)
 
 https://falcosoft.hu/
-
-zbacsko@falcosoft.hu
