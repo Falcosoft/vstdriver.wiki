@@ -3,8 +3,10 @@
 is a Windows user-mode software MIDI synthesizer driver which is capable of using any 32 or 64 bit VST2 Instruments.  
 This fork of the driver supports Windows NT4 SP6/2000/XP/Vista/7/8/10/11 (both WaveOut and ASIO output).
 
-If you would like to support the development of VST MIDI Driver (Falcomod) you can donate through PayPal:  
-[https://www.paypal.com/donate/?hosted_button_id=SY5KG9XCVDVW6](https://www.paypal.com/donate/?hosted_button_id=SY5KG9XCVDVW6)
+If you would like to support the development of VST MIDI Driver (Falcomod) you can donate through PayPal: 
+
+[![Donate through PayPal](https://github.com/Falcosoft/vstdriver/blob/master/Help/donate.gif?raw=true)](https://www.paypal.com/donate/?hosted_button_id=SY5KG9XCVDVW6) 
+
  
 
 ### New features and fixes of this fork:
