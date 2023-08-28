@@ -46,7 +46,11 @@ If you would like to support the development of VST MIDI Driver (Falcomod) you c
     It's because the configuration dialog runs with elevated administrator rights while the driver does not. So make sure to give write permission for normal 'Users' to the plugin's folder (this usually has to be done for plugins located in Program Files (x86) or Program Files).
 
 **4 channel mode:** If this option is selected then you can enjoy surround Midi sound. In WaveOut mode Port A is assigned to Front speakers and Port B is assigned to Rear speakers. In ASIO mode the speaker assignment is somewhat more versatile since you can select any ASIO channel pairs (left/right) to port A and you can set the offset from port A for the channel pair of port B.
-    You can use FSMP or Midi Trail to play back 32-channel Midi files where Midi channels 1-16 can be played on port A and Midi channels 17-32 on port B. Besides 32-channel Midi playback you can also use 4 channel audio option also for gaming. E.g. if you assign DosBox Midi to port B then game music would sound from rear speakers while normal game audio/digital effects from front speakers.
+    You can use FSMP or Midi Trail to play back 32-channel Midi files where Midi channels 1-16 can be played on port A and Midi channels 17-32 on port B. Besides 32-channel Midi playback you can also use 4 channel audio option also for gaming. E.g. if you assign DosBox Midi to port B then game music would sound from rear speakers while normal game audio/digital effects from front speakers.  
+Example 32-channel Midi files:  
+https://falcosoft.hu/ch32_midis.zip  
+Rendered 4-audio channel example of 32-channel KIKAN.MID:  
+https://falcosoft.hu/kikan_4ch.ogg
 
 **Always on Top:** By default both the configuration dialog and VST editors open in topmost state to prevent z-order problems at startup (e.g. the editors may open up behind the MIDI client that opened the port). But in some cases some VST editor related dialogs and ASIO control panels may open up behind the dialog that is in topmost state. In these cases disabling topmost status can be helpful. So if always on top is disturbing for some reason then you can switch it off for both the configuration dialog and VST editor dialogs.
 
