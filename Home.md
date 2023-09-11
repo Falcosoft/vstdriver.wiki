@@ -117,3 +117,8 @@ Have fun.
 Zoltán Bacskó (Falco)
 
 https://falcosoft.hu/
+    
+
+Ps: One of the best free all around VST2 instrument plugins is S-YXG50.  
+It's a very good replacement for the Windows default MS GS Soft Synth and it works perfectly with this driver:  
+https://veg.by/en/projects/syxg50/
