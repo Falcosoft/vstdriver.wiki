@@ -56,7 +56,7 @@ https://falcosoft.hu/kikan_4ch.ogg
 
 ### Storage of settings:
 
-The driver settings are stored in the registry at HKEY_CURRENT_USER\Software\VSTi Driver. The plugin settings are stored in the plugin's folder with the same name as the plugin dll but with the extension of.set.
+The driver settings are stored in the registry at HKEY_CURRENT_USER\Software\VSTi Driver. The plugin settings are stored in the plugin's folder with the same name as the plugin dll but with the extension of .set.
 
 Some rare to be changed driver settings have no options available on the GUI but can be changed directly from the registry if necessary:
 
