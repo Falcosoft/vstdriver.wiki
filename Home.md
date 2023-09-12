@@ -7,26 +7,24 @@ If you would like to support the development of VST MIDI Driver (Falcomod) you c
 
 [![Donate through PayPal](https://github.com/Falcosoft/vstdriver/assets/40074203/5b9dcfbb-bbc2-48e2-9709-f598386f0477)](https://www.paypal.com/donate/?hosted_button_id=SY5KG9XCVDVW6) 
 
+###  New features and fixes of this fork:
 
-
-### New features and fixes of this fork:
-
-    1. Fully configurable sample rate and sample format as well as buffer size.
-    2. Output gain adjustment.
-    3. 4-channel audio mode so you can output different ports to different speakers (surround sound MIDI).
-    4. VSTi editor dialog can be shown and used when a port is activated.
-    5. Default waveout output mode has no dependency on Bass library so it can be used with Midi clients that use Bass.
-    6. ASIO output mode with fully configurable ASIO channel selection (4-channel audio mode is also supported).
-    7. Automatic 32-channel/dual port mode when used together with Falcosoft Soundfont Midi Player (FSMP).
-    8. Improved high DPI compatibility.
-    9. Supports running status.
-    10. Supports midiOutSetVolume (MIDICAPS_VOLUME).
-    11. GUI for setting default MIDI Out device is re-enabled on Win 8+ if Coolsoft MIDI Mapper is installed.
-    12. Fixed MIDI precision/timing related issues of both previous forks.
-    13. Fixed VSTi plugin's loading/saving related problems of Arakula's fork.
-    14. Fixed high latency problem (500 ms) of Arakula's fork.
-    15. Fixed ASIO related instabilities of DB50XG's fork.
-    16. Fixed dual port related problems of DB50XG's fork.
+1. Fully configurable sample rate and sample format as well as buffer size.
+2. Output gain adjustment.
+3. 4-channel audio mode so you can output different ports to different speakers (surround sound MIDI).
+4. VSTi editor dialog can be shown and used when a port is activated.
+5. Default waveout output mode has no dependency on Bass library so it can be used with Midi clients that use Bass.
+6. ASIO output mode with fully configurable ASIO channel selection (4-channel audio mode is also supported).
+7. Automatic 32-channel/dual port mode when used together with [Falcosoft Soundfont Midi Player (FSMP)](https://falcosoft.hu/softwares.html#midiplayer).
+8. Improved high DPI compatibility.
+9. Supports running status.
+10. Supports midiOutSetVolume (MIDICAPS_VOLUME).
+11. GUI for setting default MIDI Out device is re-enabled on Win 8+ if Coolsoft MIDI Mapper is installed.
+12. Fixed MIDI precision/timing related issues of both previous forks.
+13. Fixed VSTi plugin's loading/saving related problems of Arakula's fork.
+14. Fixed high latency problem (500 ms) of Arakula's fork.
+15. Fixed ASIO related instabilities of DB50XG's fork.
+16. Fixed dual port related problems of DB50XG's fork.
 
 ![vstconfig1](https://github.com/Falcosoft/vstdriver/assets/40074203/91f0d759-791e-4860-bfb0-7c18cb530400)
 ![vstconfig2](https://github.com/Falcosoft/vstdriver/assets/40074203/c73557a1-1775-4c97-9a21-57a28fea0ef7)
