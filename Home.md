@@ -25,6 +25,7 @@ If you would like to support the development of VST MIDI Driver (Falcomod) you c
 14. Fixed high latency problem (500 ms) of Arakula's fork.
 15. Fixed ASIO related instabilities of DB50XG's fork.
 16. Fixed dual port related problems of DB50XG's fork.
+17. Added system tray menu.
 
 ![vstconfig1](https://github.com/Falcosoft/vstdriver/assets/40074203/91f0d759-791e-4860-bfb0-7c18cb530400)
 ![vstconfig2](https://github.com/Falcosoft/vstdriver/assets/40074203/c73557a1-1775-4c97-9a21-57a28fea0ef7)
@@ -51,6 +52,8 @@ Rendered 4-audio channel example of 32-channel KIKAN.MID:
 https://falcosoft.hu/kikan_4ch.ogg
 
 **Always on Top:** By default both the configuration dialog and VST editors open in topmost state to prevent z-order problems at startup (e.g. the editors may open up behind the MIDI client that opened the port). But in some cases some VST editor related dialogs and ASIO control panels may open up behind the dialog that is in topmost state. In these cases disabling topmost status can be helpful. So if always on top is disturbing for some reason then you can switch it off for both the configuration dialog and VST editor dialogs.
+
+**System tray menu:** Even if you do not select the 'Show VST dialog when port is activated' option you can still open (and close) VST editor dialogs with the help of the system tray menu. From this menu you can also send GM/GS/XG/GM2 SysEx reset messages to active VSTi plugin instances. This way you can set your preferred Midi mode or simply reset the plugin to corresponding defaults even if the used Midi client has no such feature. 
 
 ### Storage of settings:
 
