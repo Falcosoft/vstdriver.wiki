@@ -3,9 +3,7 @@
 is a Windows user-mode software MIDI synthesizer driver which is capable of using any 32 or 64 bit VST2 Instruments.  
 This fork of the driver supports Windows NT4 SP6/2000/XP/Vista/7/8/10/11 (both WaveOut and ASIO output).
 
-The source code of the included ASIO2WASAPI plugin can also be downloaded from GitHub:
-
-
+The source code of the included ASIO2WASAPI plugin can also be downloaded from GitHub:   
 [https://github.com/Falcosoft/ASIO2WASAPI/tree/VST-Midi-Driver-private-plugin](https://github.com/Falcosoft/ASIO2WASAPI/tree/VST-Midi-Driver-private-plugin)
 
 If you would like to support the development of VST MIDI Driver (Falcomod) you can donate through PayPal: 
