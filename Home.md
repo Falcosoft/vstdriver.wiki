@@ -3,6 +3,9 @@
 is a Windows user-mode software MIDI synthesizer driver which is capable of using any 32 or 64 bit VST2 Instruments.  
 This fork of the driver supports Windows NT4 SP6/2000/XP/Vista/7/8/10/11 (both WaveOut and ASIO output).
 
+The source code of the included ASIO2WASAPI plugin can also be downloaded from GitHub:
+[https://github.com/Falcosoft/ASIO2WASAPI/tree/VST-Midi-Driver-private-plugin](https://github.com/Falcosoft/ASIO2WASAPI/tree/VST-Midi-Driver-private-plugin)
+
 If you would like to support the development of VST MIDI Driver (Falcomod) you can donate through PayPal: 
 
 [![Donate through PayPal](https://github.com/Falcosoft/vstdriver/assets/40074203/5b9dcfbb-bbc2-48e2-9709-f598386f0477)](https://www.paypal.com/donate/?hosted_button_id=SY5KG9XCVDVW6) 
@@ -26,6 +29,7 @@ If you would like to support the development of VST MIDI Driver (Falcomod) you c
 15. Fixed ASIO related instabilities of DB50XG's fork.
 16. Fixed dual port related problems of DB50XG's fork.
 17. Added system tray menu.
+18. Added management of up to 10 plugins at once and switching between them at runtime (tray menu).
 
 ![vstconfig1](https://github.com/Falcosoft/vstdriver/assets/40074203/91f0d759-791e-4860-bfb0-7c18cb530400)
 ![vstconfig2](https://github.com/Falcosoft/vstdriver/assets/40074203/c73557a1-1775-4c97-9a21-57a28fea0ef7)
@@ -53,7 +57,8 @@ https://falcosoft.hu/kikan_4ch.ogg
 
 **Always on Top:** By default both the configuration dialog and VST editors open in topmost state to prevent z-order problems at startup (e.g. the editors may open up behind the MIDI client that opened the port). But in some cases some VST editor related dialogs and ASIO control panels may open up behind the dialog that is in topmost state. In these cases disabling topmost status can be helpful. So if always on top is disturbing for some reason then you can switch it off for both the configuration dialog and VST editor dialogs.
 
-**System tray menu:** Even if you do not select the 'Show VST dialog when port is activated' option you can still open (and close) VST editor dialogs with the help of the system tray menu. From this menu you can also send GM/GS/XG/GM2 SysEx reset messages to active VSTi plugin instances. This way you can set your preferred Midi mode or simply reset the plugin to corresponding defaults even if the used Midi client has no such feature. 
+**System tray menu:** Even if you do not select the 'Show VST dialog when port is activated' option you can still open (and close) VST editor dialogs with the help of the system tray menu. From this menu you can also send GM/GS/XG/GM2 SysEx reset messages to active VSTi plugin instances. This way you can set your preferred Midi mode or simply reset the plugin to corresponding defaults even if the used Midi client has no such feature.
+From version 2.2. you can also switch between pre-configured plugins from the tray menu.  
 
 ### Storage of settings:
 
