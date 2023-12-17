@@ -30,6 +30,7 @@ If you would like to support the development of VST MIDI Driver (Falcomod) you c
 16. Fixed dual port related problems of DB50XG's fork.
 17. Added system tray menu.
 18. Added management of up to 10 plugins at once and switching between them at runtime (tray menu).
+19. Added WASAPI output mode with the help of the private ASIO2WASAPI plugin.
 
 ![vstconfig1](https://github.com/Falcosoft/vstdriver/assets/40074203/91f0d759-791e-4860-bfb0-7c18cb530400)
 ![vstconfig2](https://github.com/Falcosoft/vstdriver/assets/40074203/c73557a1-1775-4c97-9a21-57a28fea0ef7)
