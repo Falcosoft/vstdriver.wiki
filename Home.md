@@ -58,8 +58,8 @@ https://falcosoft.hu/kikan_4ch.ogg
 
 **Always on Top:** By default both the configuration dialog and VST editors open in topmost state to prevent z-order problems at startup (e.g. the editors may open up behind the MIDI client that opened the port). But in some cases some VST editor related dialogs and ASIO control panels may open up behind the dialog that is in topmost state. In these cases disabling topmost status can be helpful. So if always on top is disturbing for some reason then you can switch it off for both the configuration dialog and VST editor dialogs.
 
-**System tray menu:** Even if you do not select the 'Show VST dialog when port is activated' option you can still open (and close) VST editor dialogs with the help of the system tray menu. From this menu you can also send GM/GS/XG/GM2 SysEx reset messages to active VSTi plugin instances. This way you can set your preferred Midi mode or simply reset the plugin to corresponding defaults even if the used Midi client has no such feature.
-From version 2.2. you can also switch between pre-configured plugins from the tray menu.  
+**System tray menu:** Even if you do not select the 'Show VST dialog when port is activated' option you can still open (and close) VST editor dialogs with the help of the system tray menu. From this menu you can also send GM/GS/XG/GM2 SysEx reset messages to active VSTi plugin instances. This way you can set your preferred Midi mode or simply reset the plugin to corresponding defaults even if the used Midi client has no such feature.   
+From version 2.2.0 you can also switch between pre-configured plugins from the tray menu.  
 
 ### Storage of settings:
 
