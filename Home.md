@@ -77,6 +77,12 @@ HighDpiMode: -1 (0xFFFFFFFF) = Windows normal scaling. This is the most compatib
 HighDpiMode: -2 (0xFFFFFFFE) = Plugin scaling. This is the less compatible option. Since VST2 editors cannot do scaling in 90% of cases this option most likely results in tiny editors.
 Enhanced GDI scaling optimizations are mostly visible on fonts/texts and common controls (they are sharper). Unfortunately bitmaps cannot be scaled without blur.
 
+**3. UsePrivateAsioOnly.** This option can be set during driver installation but you can change it anytime.
+This option defines if the driver should use only the ASIO2WASAPI private plugin and ignore all other system-wide ASIO drivers or not.
+This is useful if you have problems with your standard ASIO driver(s) but you still would like to use WASAPI output mode on Vista+.
+
+**4. KeepDriverLoaded.** This option defines if the driver should stay loaded even if ports are closed or not. Originally the driver switched this option on internally only when Roland's SC-VA plugin was detected since it takes long seconds to load/unload this plugin.With this option you can enable this behavior to be on/off regardless of the used plugin. The on state can be useful in case of some Midi/Multimedia players like Van Basco and WMP that always close Midi Out ports when playback is stopped and/or focus is lost (and thus the driver's tray menu also disappears).
+The off state is somewhat more compatible and conform better to specification. 
  
 
 ### Brief history of the driver:
