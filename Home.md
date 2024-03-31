@@ -89,7 +89,8 @@ VST Midi driver is a user mode driver and every Midi client opens its own instan
 But sometimes you may want to use the same driver instance with multiple clients. E.g. one client to play some Midi files and another client/controller to alter Midi controller values real-time on the same instance that is also used for playback. You may also want a global instance so that your heavy plugin (e.g. SC-VA) never closes and stays ready all the time.
 The solution for the above scenarios is VST Midi Driver Global Proxy. It creates 2 new global ports named VST MIDI Synth Global (port A / B). Every Midi client that uses one of these ports can use the same instance of the driver.
 For this the proxy uses [Tobias Erichsen's virtualMIDI driver](https://www.tobias-erichsen.de/software.html) that is also used by loopMIDI and rtpMIDI. You have to install either loopMIDI or rtpMIDI to use the global proxy. Download links can be found on the main dialog of the proxy. On the main dialog you can also select the 'Autostart with Windows' option. When no problem happens at startup the proxy is automatically loaded to the system tray. Clicking on the system tray icon opens the main dialog of the global proxy.
-Since Tobias Erichsen's virtualMIDI driver requires at least Win XP SP2 this is also true for the global proxy.
+Since Tobias Erichsen's virtualMIDI driver requires at least Win XP SP2 this is also true for the global proxy:
+
 ![vstmidiproxy](https://github.com/Falcosoft/vstdriver/assets/40074203/cc8e4d74-5f2b-4aeb-a656-0cd2c1f8d2c1)
 
  
