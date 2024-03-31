@@ -61,28 +61,37 @@ https://falcosoft.hu/kikan_4ch.ogg
 **System tray menu:** Even if you do not select the 'Show VST dialog when port is activated' option you can still open (and close) VST editor dialogs with the help of the system tray menu. From this menu you can also send GM/GS/XG/GM2 SysEx reset messages to active VSTi plugin instances. This way you can set your preferred Midi mode or simply reset the plugin to corresponding defaults even if the used Midi client has no such feature.   
 From version 2.2.0 you can also switch between pre-configured plugins from the tray menu.  
 
-### Storage of settings:
-
-The driver settings are stored in the registry at HKEY_CURRENT_USER\Software\VSTi Driver. The plugin settings are stored in the plugin's folder with the same name as the plugin dll but with the extension of .set.
-
-Some rare to be changed driver settings have no options available on the GUI but can be changed directly from the registry if necessary:
+### Advanced settings:
 
 **1. EnableSinglePort32ChMode.** Enabled by default so has a value of 1. When the driver used together with FSMP it can accept the special 0xF5 xx MIDI port select messages sent by FSMP to select ports automatically. This way the driver can open port B automatically (or vice versa port A when port B is selected as output port) when a 32-channel MIDI file is detected by FSMP. You can disable this function if you set the value to 0.
 
-**2. HighDpiMode.** This option sets the High DPI mode of the VST editor dialog together with the embedded GUI of the plugin.
-Since VST2 editors mostly do not handle high DPI at all the default is not DPI aware + GDI scaling in Win10 1809+. The default DPI mode is rather compatible but DPI mode can be changed the following way:
-
-HighDpiMode: -5 (0xFFFFFFFB) = Windows enhanced GDI scaling (Win10 1809+). This is the default.
-HighDpiMode: -1 (0xFFFFFFFF) = Windows normal scaling. This is the most compatible one but results in blurry texts. This is the default before Win10 1809 (Vista/7/8/10).
-HighDpiMode: -2 (0xFFFFFFFE) = Plugin scaling. This is the less compatible option. Since VST2 editors cannot do scaling in 90% of cases this option most likely results in tiny editors.
-Enhanced GDI scaling optimizations are mostly visible on fonts/texts and common controls (they are sharper). Unfortunately bitmaps cannot be scaled without blur.
+**2. KeepDriverLoaded.** This option defines if the driver should stay loaded even if ports are closed or not. Originally the driver switched this option on internally only when Roland's SC-VA plugin was detected since it takes long seconds to load/unload this plugin.With this option you can enable this behavior to be on/off regardless of the used plugin. The on state can be useful in case of some Midi/Multimedia players like Van Basco and WMP that always close Midi Out ports when playback is stopped and/or focus is lost (and thus the driver's tray menu also disappears).
+The off state is somewhat more compatible and conform better to specification.
 
 **3. UsePrivateAsioOnly.** This option can be set during driver installation but you can change it anytime.
 This option defines if the driver should use only the ASIO2WASAPI private plugin and ignore all other system-wide ASIO drivers or not.
 This is useful if you have problems with your standard ASIO driver(s) but you still would like to use WASAPI output mode on Vista+.
 
-**4. KeepDriverLoaded.** This option defines if the driver should stay loaded even if ports are closed or not. Originally the driver switched this option on internally only when Roland's SC-VA plugin was detected since it takes long seconds to load/unload this plugin.With this option you can enable this behavior to be on/off regardless of the used plugin. The on state can be useful in case of some Midi/Multimedia players like Van Basco and WMP that always close Midi Out ports when playback is stopped and/or focus is lost (and thus the driver's tray menu also disappears).
-The off state is somewhat more compatible and conform better to specification. 
+**4. HighDpiMode. This option sets the High DPI mode of the VST editor dialog(s) together with the embedded GUI of the plugins.
+Since VST2 editors mostly do not handle high DPI at all the default is not DPI aware + GDI scaling in Win10 1809+. The default DPI mode is rather compatible but DPI mode can be changed the following way:
+
+System enhanced: Windows enhanced GDI scaling (Win10 1809+). This is the default. Enhanced GDI scaling optimizations are mostly visible on fonts/texts and common controls (they are sharper). Unfortunately bitmaps cannot be scaled without blur.
+System: Windows normal scaling. This is the most compatible one but results in blurry texts. This is the default before Win10 1809 (Vista/7/8/10).
+Application: Plugin scaling. This is the least compatible option. Since VST2 editors cannot do scaling in 90% of cases this option most likely results in tiny editors on high DPI screens.
+
+### Storage of settings:
+
+The driver settings are stored in the registry at HKEY_CURRENT_USER\Software\VSTi Driver. The plugin settings are stored in the plugin's folder with the same name as the plugin dll but with the extension of .set.
+
+### VST Midi Driver Global Proxy:
+
+VST Midi driver is a user mode driver and every Midi client opens its own instance of the driver. This has the advantage that you can use as many Midi clients at once with VST Midi driver as you want. Each Midi client can open its own instance (provided the driver is not set to use exclusive mode ASIO/WASAPI audio output). In this respect VST Midi driver is fully multi-client and does not have such restrictions as traditional Midi Out ports/drivers.
+But sometimes you may want to use the same driver instance with multiple clients. E.g. one client to play some Midi files and another client/controller to alter Midi controller values real-time on the same instance that is also used for playback. You may also want a global instance so that your heavy plugin (e.g. SC-VA) never closes and stays ready all the time.
+The solution for the above scenarios is VST Midi Driver Global Proxy. It creates 2 new global ports named VST MIDI Synth Global (port A / B). Every Midi client that uses one of these ports can use the same instance of the driver.
+For this the proxy uses [Tobias Erichsen's virtualMIDI driver](https://www.tobias-erichsen.de/software.html) that is also used by loopMIDI and rtpMIDI. You have to install either loopMIDI or rtpMIDI to use the global proxy. Download links can be found on the main dialog of the proxy. On the main dialog you can also select the 'Autostart with Windows' option. When no problem happens at startup the proxy is automatically loaded to the system tray. Clicking on the system tray icon opens the main dialog of the global proxy.
+Since Tobias Erichsen's virtualMIDI driver requires at least Win XP SP2 this is also true for the global proxy.
+![vstmidiproxy](https://github.com/Falcosoft/vstdriver/assets/40074203/cc8e4d74-5f2b-4aeb-a656-0cd2c1f8d2c1)
+
  
 
 ### Brief history of the driver:
