@@ -72,7 +72,7 @@ The off state is somewhat more compatible and conform better to specification.
 This option defines if the driver should use only the ASIO2WASAPI private plugin and ignore all other system-wide ASIO drivers or not.
 This is useful if you have problems with your standard ASIO driver(s) but you still would like to use WASAPI output mode on Vista+.
 
-**4. HighDpiMode. This option sets the High DPI mode of the VST editor dialog(s) together with the embedded GUI of the plugins.
+**4. HighDpiMode.** This option sets the High DPI mode of the VST editor dialog(s) together with the embedded GUI of the plugins.
 Since VST2 editors mostly do not handle high DPI at all the default is not DPI aware + GDI scaling in Win10 1809+. The default DPI mode is rather compatible but DPI mode can be changed the following way:
 
 System enhanced: Windows enhanced GDI scaling (Win10 1809+). This is the default. Enhanced GDI scaling optimizations are mostly visible on fonts/texts and common controls (they are sharper). Unfortunately bitmaps cannot be scaled without blur.
